@@ -3061,6 +3061,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://cdn.bosagence.ru/services/razrabotka-saytov-novosibirsk.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://cdn.bosagence.ru/services/razrabotka-saytov-obrazovanie.html</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
@@ -3376,12 +3381,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://cdn.bosagence.ru/services/razrabotka-veb-prilozheniy-lektsii.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://cdn.bosagence.ru/services/razrabotka-veb-prilozheniy-na-yazyke-python.html</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cdn.bosagence.ru/services/razrabotka-veb-prilozheniy-programmy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cdn.bosagence.ru/services/razrabotka-veb-prilozheniy-s-ispolzovaniem-flask.html</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
@@ -6682,6 +6697,11 @@
   </url>
   <url>
     <loc>https://cdn.bosagence.ru/services/tekhnologiya-razrabotki-veb-saytov.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cdn.bosagence.ru/services/telefony-razrabotka-saytov.html</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
