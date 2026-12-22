@@ -1741,6 +1741,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://cdn.bosagence.ru/services/okpd-2-razrabotka-sayta.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://cdn.bosagence.ru/services/okved-razrabotka-saytov.html</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
@@ -2542,6 +2547,11 @@
   </url>
   <url>
     <loc>https://cdn.bosagence.ru/services/razrabotka-ofitsialnykh-saytov.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cdn.bosagence.ru/services/razrabotka-oformleniya-sayta.html</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
@@ -4716,6 +4726,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://cdn.bosagence.ru/services/seo-mastera.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://cdn.bosagence.ru/services/seo-materialov.html</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
@@ -6367,6 +6382,11 @@
   </url>
   <url>
     <loc>https://cdn.bosagence.ru/services/seo-yoon.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cdn.bosagence.ru/services/seo-yun.html</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
