@@ -131,6 +131,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://cdn.bosagence.ru/services/alt-seo.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://cdn.bosagence.ru/services/am-seo.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
@@ -2446,6 +2451,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://cdn.bosagence.ru/services/razrabotka-internet-magazina-pod-klyuch.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://cdn.bosagence.ru/services/razrabotka-internet-magazina-pod.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
@@ -2457,6 +2467,11 @@
   </url>
   <url>
     <loc>https://cdn.bosagence.ru/services/razrabotka-internet-magazina.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cdn.bosagence.ru/services/razrabotka-internet-magazinov-klyuch.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
   </url>
@@ -4082,6 +4097,11 @@
   </url>
   <url>
     <loc>https://cdn.bosagence.ru/services/seo-apps.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cdn.bosagence.ru/services/seo-aso.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
   </url>
