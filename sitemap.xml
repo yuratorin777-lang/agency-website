@@ -1471,6 +1471,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://cdn.bosagence.ru/services/live-seo.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://cdn.bosagence.ru/services/lokalnoe-seo.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
@@ -3842,6 +3847,11 @@
   </url>
   <url>
     <loc>https://cdn.bosagence.ru/services/rol-seo-v-tsifrovom-marketinge.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cdn.bosagence.ru/services/ru-razrabotka-i-prodvizhenie-sayta.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
@@ -7231,6 +7241,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://cdn.bosagence.ru/services/tekhnologii-veb-dizayna-i-razrabotki.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://cdn.bosagence.ru/services/tekhnologiya-razrabotki-veb-prilozheniy.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
@@ -7852,6 +7867,11 @@
   </url>
   <url>
     <loc>https://cdn.bosagence.ru/services/veb-razrabotka-zakazy.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cdn.bosagence.ru/services/veb-razrabotka-zaochno.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
